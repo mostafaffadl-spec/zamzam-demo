@@ -1,0 +1,550 @@
+{
+  "store": {
+    "name": "زمزم مصر · لاب توب ستور",
+    "whatsapp": "201031020591",
+    "currency": "ج.م",
+    "site": "https://mostafaffadl-spec.github.io/zamzam-demo/"
+  },
+  "note": "هذا الملف هو المكان الوحيد لتعديل المنتجات والأسعار. عدّل هنا ثم شغّل node build.mjs.",
+  "categories": [
+    {
+      "id": "laptops",
+      "label": "لابتوبات"
+    },
+    {
+      "id": "tablets",
+      "label": "تابلت وقارئات"
+    },
+    {
+      "id": "accessories",
+      "label": "اكسسوارات"
+    },
+    {
+      "id": "drawing",
+      "label": "تابلت رسم"
+    },
+    {
+      "id": "screens",
+      "label": "شاشات وطابعات"
+    }
+  ],
+  "products": [
+    {
+      "id": "microsoft-surface-laptop-7",
+      "category": "laptops",
+      "name": "Microsoft Surface Laptop 7",
+      "spec": "13.8 بوصة · Ultra 7 · 16 جيجا · 512 جيجا",
+      "price": "127,999 ج.م",
+      "was": "149,999 ج.م",
+      "image": "img/39fdc89067db.jpg",
+      "alt": "لابتوب سيرفس لابتوب 7",
+      "badge": "خصم"
+    },
+    {
+      "id": "microsoft-surface-pro-12",
+      "category": "laptops",
+      "name": "Microsoft Surface Pro 12",
+      "spec": "13 بوصة · X2 Elite · 32 جيجا · 1 تيرا",
+      "price": "194,999 ج.م",
+      "was": "199,999 ج.م",
+      "image": "img/efc8d2f5710a.jpg",
+      "alt": "سيرفس برو 12",
+      "badge": "خصم"
+    },
+    {
+      "id": "microsoft-surface-pro-11",
+      "category": "laptops",
+      "name": "Microsoft Surface Pro 11",
+      "spec": "13 بوصة · X Elite · 32 جيجا · 1 تيرا",
+      "price": "153,999 ج.م",
+      "was": "170,499 ج.م",
+      "image": "img/8585db798ed8.jpg",
+      "alt": "سيرفس برو 11",
+      "badge": "خصم"
+    },
+    {
+      "id": "boox-note-air6-c",
+      "category": "tablets",
+      "name": "BOOX Note Air6 C",
+      "spec": "قارئ ملون · 10.3 بوصة",
+      "price": "32,999 ج.م",
+      "was": "37,399 ج.م",
+      "image": "img/a62c5ebaed1a.jpg",
+      "alt": "تابلت بوكس نوت إير 6 سي",
+      "badge": "خصم"
+    },
+    {
+      "id": "boox-tablet-go-10-3",
+      "category": "tablets",
+      "name": "BOOX Tablet Go 10.3",
+      "spec": "الجيل الثاني",
+      "price": "23,999 ج.م",
+      "was": "27,499 ج.م",
+      "image": "img/4feec317cca0.jpg",
+      "alt": "تابلت بوكس جو 10.3",
+      "badge": "خصم"
+    },
+    {
+      "id": "boox-go-color-7",
+      "category": "tablets",
+      "name": "BOOX Go Color 7",
+      "spec": "الجيل الثاني",
+      "price": "17,499 ج.م",
+      "was": "20,899 ج.م",
+      "image": "img/9e99ed7ecc74.jpg",
+      "alt": "قارئ بوكس جو كولور 7",
+      "badge": "خصم"
+    },
+    {
+      "id": "sony-wh-1000xm5",
+      "category": "accessories",
+      "name": "Sony WH-1000XM5",
+      "spec": "سماعة لاسلكية بعزل ضوضاء",
+      "price": "16,499 ج.م",
+      "was": "",
+      "image": "img/a32e6d53e2d2.jpg",
+      "alt": "سماعة سوني WH-1000XM5",
+      "badge": ""
+    },
+    {
+      "id": "microsoft-arc-mouse",
+      "category": "accessories",
+      "name": "Microsoft Arc Mouse",
+      "spec": "ماوس لاسلكي قابل للطي",
+      "price": "6,499 ج.م",
+      "was": "6,999 ج.م",
+      "image": "img/39acee4f0fdd.jpg",
+      "alt": "ماوس مايكروسوفت آرك",
+      "badge": "خصم"
+    },
+    {
+      "id": "surface-pro-signature-keyboard",
+      "category": "accessories",
+      "name": "Surface Pro Signature Keyboard",
+      "spec": "مع قلم Slim Pen",
+      "price": "20,899 ج.م",
+      "was": "21,999 ج.م",
+      "image": "img/fbc215c17930.jpg",
+      "alt": "كيبورد سيرفس برو مع القلم",
+      "badge": "خصم"
+    },
+    {
+      "id": "surface-thunderbolt-4-dock",
+      "category": "accessories",
+      "name": "Surface Thunderbolt 4 Dock",
+      "spec": "دوك للشغل",
+      "price": "19,799 ج.م",
+      "was": "21,000 ج.م",
+      "image": "img/e26f12c9f4f7.jpg",
+      "alt": "دوك سيرفس ثندربولت 4",
+      "badge": "خصم"
+    },
+    {
+      "id": "xppen-deco-640",
+      "category": "drawing",
+      "name": "XPPen Deco 640",
+      "spec": "تابلت رسم",
+      "price": "2,599 ج.م",
+      "was": "2,699 ج.م",
+      "image": "img/55cfb943b22c.jpg",
+      "alt": "تابلت رسم إكس بي بن ديكو 640",
+      "badge": "خصم"
+    },
+    {
+      "id": "huion-kamvas-13",
+      "category": "drawing",
+      "name": "HUION Kamvas 13",
+      "spec": "شاشة رسم مع ستاند",
+      "price": "21,999 ج.م",
+      "was": "25,299 ج.م",
+      "image": "img/45a85681b358.jpg",
+      "alt": "شاشة رسم هويون كامفاس 13",
+      "badge": "خصم"
+    },
+    {
+      "id": "dell-latitude-5540",
+      "category": "laptops",
+      "name": "Dell Latitude 5540",
+      "spec": "Core i5-1335U · 16 جيجا DDR4 · 256 جيجا SSD · 15.6 بوصة FHD",
+      "price": "25,500 ج.م",
+      "was": "",
+      "image": "img/dell-latitude-5540.jpg",
+      "alt": "Dell Latitude 5540",
+      "badge": ""
+    },
+    {
+      "id": "hp-elitebook-840-g10",
+      "category": "laptops",
+      "name": "HP EliteBook 840 G10",
+      "spec": "Core i5-1345U · Iris Xe · 16 جيجا · 512 جيجا SSD · 14 بوصة WUXGA",
+      "price": "24,900 ج.م",
+      "was": "",
+      "image": "img/hp-elitebook-840-g10.jpg",
+      "alt": "HP EliteBook 840 G10",
+      "badge": ""
+    },
+    {
+      "id": "lenovo-thinkpad-t490",
+      "category": "laptops",
+      "name": "Lenovo ThinkPad T490",
+      "spec": "Core i7-8665U · 16 جيجا · 256 جيجا NVMe · 14 بوصة FHD · NVIDIA",
+      "price": "17,000 ج.م",
+      "was": "",
+      "image": "img/lenovo-thinkpad-t490.jpg",
+      "alt": "Lenovo ThinkPad T490",
+      "badge": ""
+    },
+    {
+      "id": "dell-precision-3560",
+      "category": "laptops",
+      "name": "Dell Precision 3560",
+      "spec": "Core i7-1185G7 · NVIDIA T500 2GB · 16 جيجا · 256 جيجا · 15.6 بوصة FHD",
+      "price": "25,000 ج.م",
+      "was": "",
+      "image": "img/dell-precision-3560.jpg",
+      "alt": "Dell Precision 3560",
+      "badge": ""
+    },
+    {
+      "id": "hp-zbook-firefly-15-g8",
+      "category": "laptops",
+      "name": "HP ZBook Firefly 15 G8",
+      "spec": "Core i7-1185G7 · NVIDIA T500 4GB · 16 جيجا · 256 جيجا · 15.6 بوصة FHD",
+      "price": "32,000 ج.م",
+      "was": "",
+      "image": "img/hp-zbook-firefly-15-g8.jpg",
+      "alt": "HP ZBook Firefly 15 G8",
+      "badge": ""
+    },
+    {
+      "id": "apple-macbook-air-13-3-2017",
+      "category": "laptops",
+      "name": "Apple MacBook Air 13.3 (2017)",
+      "spec": "Core i5 · 8 جيجا · 128 جيجا SSD · Space Gray",
+      "price": "9,900 ج.م",
+      "was": "",
+      "image": "img/apple-macbook-air-13-3-2017.jpg",
+      "alt": "Apple MacBook Air 13.3 (2017)",
+      "badge": ""
+    },
+    {
+      "id": "apple-macbook-pro-13-m1",
+      "category": "laptops",
+      "name": "Apple MacBook Pro 13\" M1",
+      "spec": "شيب M1 · 16 جيجا · 512 جيجا SSD",
+      "price": "52,000 ج.م",
+      "was": "",
+      "image": "img/apple-macbook-pro-13-m1.jpg",
+      "alt": "Apple MacBook Pro 13\" M1",
+      "badge": ""
+    },
+    {
+      "id": "dell-latitude-5430",
+      "category": "laptops",
+      "name": "Dell Latitude 5430",
+      "spec": "Core i5-1235U · Iris Xe · 16 جيجا · 512 جيجا SSD · 14 بوصة FHD",
+      "price": "25,999 ج.م",
+      "was": "",
+      "image": "img/dell-latitude-5430.jpg",
+      "alt": "Dell Latitude 5430",
+      "badge": ""
+    },
+    {
+      "id": "hp-elitebook-845-g7",
+      "category": "laptops",
+      "name": "HP EliteBook 845 G7",
+      "spec": "Ryzen 5 PRO 4650U · 8 جيجا · 256 جيجا SSD · 14 بوصة FHD",
+      "price": "15,000 ج.م",
+      "was": "",
+      "image": "img/hp-elitebook-845-g7.jpg",
+      "alt": "HP EliteBook 845 G7",
+      "badge": ""
+    },
+    {
+      "id": "lenovo-thinkpad-x1-yoga-gen-5",
+      "category": "laptops",
+      "name": "Lenovo ThinkPad X1 Yoga Gen 5",
+      "spec": "Core i5-10310U · 16 جيجا · 256 جيجا NVMe · 14 بوصة تاتش",
+      "price": "20,499 ج.م",
+      "was": "",
+      "image": "img/lenovo-thinkpad-x1-yoga-gen-5.jpg",
+      "alt": "Lenovo ThinkPad X1 Yoga Gen 5",
+      "badge": ""
+    },
+    {
+      "id": "dell-latitude-7420",
+      "category": "laptops",
+      "name": "Dell Latitude 7420",
+      "spec": "Core i5-1145G7 · Iris Xe · 8 جيجا · 256 جيجا NVMe · 14 بوصة FHD",
+      "price": "13,500 ج.م",
+      "was": "",
+      "image": "img/dell-latitude-7420.jpg",
+      "alt": "Dell Latitude 7420",
+      "badge": ""
+    },
+    {
+      "id": "hp-probook-450-g9",
+      "category": "laptops",
+      "name": "HP ProBook 450 G9",
+      "spec": "Core i7-1255U · Iris Xe · 16 جيجا · 256 جيجا SSD · 15.6 بوصة",
+      "price": "25,499 ج.م",
+      "was": "",
+      "image": "img/hp-probook-450-g9.jpg",
+      "alt": "HP ProBook 450 G9",
+      "badge": ""
+    },
+    {
+      "id": "lenovo-thinkpad-l14-gen-3",
+      "category": "laptops",
+      "name": "Lenovo ThinkPad L14 Gen 3",
+      "spec": "Core i5-1245U · Iris Xe · 16 جيجا · 256 جيجا SSD · 14 بوصة FHD",
+      "price": "20,499 ج.م",
+      "was": "",
+      "image": "img/lenovo-thinkpad-l14-gen-3.jpg",
+      "alt": "Lenovo ThinkPad L14 Gen 3",
+      "badge": ""
+    },
+    {
+      "id": "apple-ipad-11-a16",
+      "category": "tablets",
+      "name": "Apple iPad 11\" (A16)",
+      "spec": "شاشة 11 بوصة · Wi-Fi · 128 جيجا · كاميرا Center Stage",
+      "price": "28,500 ج.م",
+      "was": "",
+      "image": "img/apple-ipad-11-a16.jpg",
+      "alt": "Apple iPad 11\" (A16)",
+      "badge": ""
+    },
+    {
+      "id": "microsoft-surface-pro-7",
+      "category": "tablets",
+      "name": "Microsoft Surface Pro 7",
+      "spec": "Core i7-1065G7 · 16 جيجا · 256 جيجا SSD · 12.3 بوصة 3K IPS",
+      "price": "25,500 ج.م",
+      "was": "",
+      "image": "img/microsoft-surface-pro-7.jpg",
+      "alt": "Microsoft Surface Pro 7",
+      "badge": ""
+    },
+    {
+      "id": "dell-latitude-7212-rugged-extreme",
+      "category": "tablets",
+      "name": "Dell Latitude 7212 Rugged Extreme",
+      "spec": "Core i5-7300U · 8 جيجا · 128 جيجا · 11.6 بوصة FHD · مقاوم للصدمات",
+      "price": "27,999 ج.م",
+      "was": "",
+      "image": "img/dell-latitude-7212-rugged-extreme.jpg",
+      "alt": "Dell Latitude 7212 Rugged Extreme",
+      "badge": ""
+    },
+    {
+      "id": "panasonic-toughbook-fz-g1",
+      "category": "tablets",
+      "name": "Panasonic Toughbook FZ-G1",
+      "spec": "Core i5-3437U · 4 جيجا · 128 جيجا SSD · 10.1 بوصة",
+      "price": "12,499 ج.م",
+      "was": "",
+      "image": "img/panasonic-toughbook-fz-g1.jpg",
+      "alt": "Panasonic Toughbook FZ-G1",
+      "badge": ""
+    },
+    {
+      "id": "logitech-mx-master-3s",
+      "category": "accessories",
+      "name": "Logitech MX Master 3S",
+      "spec": "ماوس لاسلكي · 8000 DPI · Bluetooth و Logi Bolt",
+      "price": "4,500 ج.م",
+      "was": "",
+      "image": "img/logitech-mx-master-3s.jpg",
+      "alt": "Logitech MX Master 3S",
+      "badge": ""
+    },
+    {
+      "id": "logitech-mx-keys-s-combo",
+      "category": "accessories",
+      "name": "Logitech MX Keys S Combo",
+      "spec": "كيبورد وماوس لاسلكي · إضاءة · شحن USB-C",
+      "price": "8,000 ج.م",
+      "was": "",
+      "image": "img/logitech-mx-keys-s-combo.jpg",
+      "alt": "Logitech MX Keys S Combo",
+      "badge": ""
+    },
+    {
+      "id": "logitech-mx-vertical",
+      "category": "accessories",
+      "name": "Logitech MX Vertical",
+      "spec": "ماوس عمودي مريح · 4000 DPI · Bluetooth",
+      "price": "6,599 ج.م",
+      "was": "",
+      "image": "img/logitech-mx-vertical.jpg",
+      "alt": "Logitech MX Vertical",
+      "badge": ""
+    },
+    {
+      "id": "logitech-g-pro-x-superlight",
+      "category": "accessories",
+      "name": "Logitech G PRO X SUPERLIGHT",
+      "spec": "ماوس جيمنج لاسلكي · 25,600 DPI · 63 جرام",
+      "price": "7,777 ج.م",
+      "was": "",
+      "image": "img/logitech-g-pro-x-superlight.jpg",
+      "alt": "Logitech G PRO X SUPERLIGHT",
+      "badge": ""
+    },
+    {
+      "id": "hyperx-cloud-stinger-2-wireless",
+      "category": "accessories",
+      "name": "HyperX Cloud Stinger 2 Wireless",
+      "spec": "هيدست جيمنج لاسلكي · بطارية 20 ساعة · مايك عازل",
+      "price": "4,999 ج.م",
+      "was": "",
+      "image": "img/hyperx-cloud-stinger-2-wireless.jpg",
+      "alt": "HyperX Cloud Stinger 2 Wireless",
+      "badge": ""
+    },
+    {
+      "id": "logitech-h540",
+      "category": "accessories",
+      "name": "Logitech H540",
+      "spec": "هيدست USB · صوت ستيريو · مايك عازل للضوضاء",
+      "price": "2,100 ج.م",
+      "was": "",
+      "image": "img/logitech-h540.jpg",
+      "alt": "Logitech H540",
+      "badge": ""
+    },
+    {
+      "id": "sandisk-portable-ssd-500gb",
+      "category": "accessories",
+      "name": "SanDisk Portable SSD 500GB",
+      "spec": "هارد خارجي SSD · USB 3.2 Gen 2 Type-C",
+      "price": "7,399 ج.م",
+      "was": "",
+      "image": "img/sandisk-portable-ssd-500gb.jpg",
+      "alt": "SanDisk Portable SSD 500GB",
+      "badge": ""
+    },
+    {
+      "id": "ugreen-uno-6-in-1-usb-c-hub",
+      "category": "accessories",
+      "name": "UGREEN Uno 6-in-1 USB-C Hub",
+      "spec": "هَب USB-C · HDMI 4K 60Hz · PD 100W · USB 3.0",
+      "price": "1,799 ج.م",
+      "was": "",
+      "image": "img/ugreen-uno-6-in-1-usb-c-hub.jpg",
+      "alt": "UGREEN Uno 6-in-1 USB-C Hub",
+      "badge": ""
+    },
+    {
+      "id": "dell-65w-laptop-charger",
+      "category": "accessories",
+      "name": "Dell 65W Laptop Charger",
+      "spec": "شارج 19.5V 3.34A · سن 4.5mm · أصلي",
+      "price": "799 ج.م",
+      "was": "",
+      "image": "img/dell-65w-laptop-charger.jpg",
+      "alt": "Dell 65W Laptop Charger",
+      "badge": ""
+    },
+    {
+      "id": "dell-laptop-backpack-15-6",
+      "category": "accessories",
+      "name": "Dell Laptop Backpack 15.6\"",
+      "spec": "شنطة ضهر · جيب مبطن 15.6 بوصة · مقاومة للماء",
+      "price": "2,399 ج.م",
+      "was": "",
+      "image": "img/dell-laptop-backpack-15-6.jpg",
+      "alt": "Dell Laptop Backpack 15.6\"",
+      "badge": ""
+    },
+    {
+      "id": "dell-p2422he-24",
+      "category": "screens",
+      "name": "Dell P2422HE 24\"",
+      "spec": "شاشة 24 بوصة FHD · USB-C · حواف رفيعة",
+      "price": "3,000 ج.م",
+      "was": "",
+      "image": "img/dell-p2422he-24.jpg",
+      "alt": "Dell P2422HE 24\"",
+      "badge": ""
+    },
+    {
+      "id": "dell-ultrasharp-u2718q-27",
+      "category": "screens",
+      "name": "Dell UltraSharp U2718Q 27\"",
+      "spec": "شاشة 27 بوصة 4K UHD IPS HDR · USB Hub",
+      "price": "7,999 ج.م",
+      "was": "",
+      "image": "img/dell-ultrasharp-u2718q-27.jpg",
+      "alt": "Dell UltraSharp U2718Q 27\"",
+      "badge": ""
+    },
+    {
+      "id": "lenovo-thinkvision-p27h-28-27",
+      "category": "screens",
+      "name": "Lenovo ThinkVision P27h-28 27\"",
+      "spec": "شاشة 27 بوصة 2K QHD IPS · USB Type-C Docking",
+      "price": "7,249 ج.م",
+      "was": "",
+      "image": "img/lenovo-thinkvision-p27h-28-27.jpg",
+      "alt": "Lenovo ThinkVision P27h-28 27\"",
+      "badge": ""
+    },
+    {
+      "id": "hp-e24d-g4-24",
+      "category": "screens",
+      "name": "HP E24d G4 24\"",
+      "spec": "شاشة 24 بوصة FHD IPS · USB-C 100W · كاميرا و LAN",
+      "price": "8,249 ج.م",
+      "was": "",
+      "image": "img/hp-e24d-g4-24.jpg",
+      "alt": "HP E24d G4 24\"",
+      "badge": ""
+    },
+    {
+      "id": "dell-p2722h-27",
+      "category": "screens",
+      "name": "Dell P2722H 27\"",
+      "spec": "شاشة 27 بوصة FHD IPS · 99% sRGB · USB Hub",
+      "price": "7,249 ج.م",
+      "was": "",
+      "image": "img/dell-p2722h-27.jpg",
+      "alt": "Dell P2722H 27",
+      "badge": ""
+    },
+    {
+      "id": "ricoh-sp-c262dnw",
+      "category": "screens",
+      "name": "Ricoh SP C262DNw",
+      "spec": "طابعة ليزر ألوان · 21 صفحة/دقيقة · واي فاي",
+      "price": "8,249 ج.م",
+      "was": "",
+      "image": "img/ricoh-sp-c262dnw.jpg",
+      "alt": "Ricoh SP C262DNw",
+      "badge": ""
+    },
+    {
+      "id": "kyocera-ecosys-fs-4200dn",
+      "category": "screens",
+      "name": "Kyocera ECOSYS FS-4200DN",
+      "spec": "طابعة ليزر أبيض وأسود · 50 صفحة/دقيقة · دوبلكس وشبكة",
+      "price": "3,799 ج.م",
+      "was": "",
+      "image": "img/kyocera-ecosys-fs-4200dn.jpg",
+      "alt": "Kyocera ECOSYS FS-4200DN",
+      "badge": ""
+    },
+    {
+      "id": "zebra-zd421t",
+      "category": "screens",
+      "name": "Zebra ZD421t",
+      "spec": "طابعة باركود حرارية · 203 dpi · إيثرنت وبلوتوث",
+      "price": "19,000 ج.م",
+      "was": "",
+      "image": "img/zebra-zd421t.jpg",
+      "alt": "Zebra ZD421t",
+      "badge": ""
+    }
+  ]
+}
